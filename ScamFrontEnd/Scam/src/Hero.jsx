@@ -1,4 +1,4 @@
-
+import shield from "./assets/shield.png";
 
 function Hero(){
     return(
@@ -11,7 +11,7 @@ function Hero(){
         </div>
 
         <div className="image">
-            <img src="src\assets\shield.png"/>
+            <img src={shield}/>
         </div>
            
         </div>

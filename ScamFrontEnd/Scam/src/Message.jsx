@@ -32,7 +32,7 @@ function Message(){
 
         try{
             console.log("trying......")
-            const response=await fetch("http://127.0.0.1:8000/analyse",{
+            const response=await fetch("https://scam-analyser.onrender.com/analyse",{
                 method:"POST",
                 headers:{
                     "Content-Type":"application/json"
