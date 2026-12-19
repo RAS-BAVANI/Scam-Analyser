@@ -1,0 +1,324 @@
+*{
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+
+
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: aliceblue;
+  padding: 10px;
+}
+
+
+.pages{
+  width: 15%;
+  display: flex;
+  justify-content:center;
+  gap:10px;
+  align-items: center;
+}
+
+.pages p:hover{
+  background-color: #05193e;
+  padding: 8px;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.hero{
+  background-color: #05193e;
+  padding: 10px;
+  padding: 40px;
+  
+}
+
+.hero div p{
+   color: rgb(6, 225, 225);
+   padding: 10px;
+   border-radius: 15px;
+   border-color: rgb(6, 225, 225);
+   border-width: 2px;
+}
+
+.hero div h1{
+  color: whitesmoke;
+  line-height: 45px;
+}
+
+.hero div h3{
+  color: #c7c6c6;
+}
+
+.outer,
+.wrapper{
+ display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container{
+  width: 1000px;
+  height: 400px;
+  padding: 20px;
+  background-color: hsl(30, 11%, 96%);
+  margin-top: 50px;
+  border-radius: 20px;
+  box-shadow: 2px 2px 10px grey;
+ 
+  
+}
+
+.msgInp{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text{
+  width: 90%;
+  height: 150px;
+  outline: none;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 2px 2px 8px rgb(139, 137, 137);
+  padding: 10px;
+  font-size: 16px;
+}
+
+
+.btn .analyse{
+     background-color: #05193e;
+     padding: 8px;
+     color: #c7c6c6;
+     border-radius: 10px;
+     border:  #05193e;
+     margin-right: 20px;
+}
+
+.btn .clear{
+     padding: 8px;
+     border-radius: 10px;
+     background-color: #fff;
+     
+}
+
+
+.btn .analyse:hover{
+  cursor: pointer;
+  background-color: #07265f;
+}
+
+.btn .clear:hover{
+  cursor: pointer;
+  background-color: #c7c6c6;
+}
+
+.inner{
+  padding: 20px;
+  width: 1000px;
+}
+
+.cardOuter{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+
+.card{
+  background-color: hsl(30, 11%, 96%);
+  box-shadow: 2px 2px 4px grey;
+  padding: 10px;
+  border-radius: 10px;
+  
+}
+
+
+.info{
+  color: #068c47;
+  padding: 5px;
+  border: 2px solid #068c47;
+  border-radius: 15px;
+  background-color: #c3f1d963;
+  margin-top: 30px;
+}
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  box-shadow:  0px -5px 10px -3px grey;
+  background-color: rgba(128, 128, 128, 0.147);
+}
+
+.analysis{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+  
+
+}
+
+.result{
+  background-color: #d6dae0;
+  width: 1000px;
+  border-radius: 15px;
+  
+  background-color: #06358e;
+  box-shadow: 2px 2px 10px grey;
+}
+
+.header{
+  padding-left: 20px;
+  color: #d6dae0;
+}
+
+.discover{
+  background-color: #fff;
+  padding: 18px;
+  border-radius: 15px;
+}
+
+.red{
+  background-color: #fcb8b8;
+  padding: 5px;
+  padding-left: 15px;
+  border-radius: 10px;
+  border:2px solid #f65151;
+}
+
+.red-res{
+  padding: 8px;
+  background-color: #f03333;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.green{
+  background-color: #a1f4a1;
+  padding: 5px;
+  padding-left: 15px;
+  border-radius: 10px;
+  border:2px solid green;
+}
+
+.green-res{
+  padding: 8px;
+  background-color: green;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.yellow{
+  background-color: #f1f192;
+  padding: 5px;
+  padding-left: 15px;
+  border-radius: 10px;
+  border:2px solid #ffb300;
+}
+
+.yellow-res{
+  padding: 8px;
+  background-color: #de8f06;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.warnings{
+  margin-top:10px;
+  padding: 15px;
+  border-radius: 15px;
+  border:1px solid rgb(189, 186, 186);
+  box-shadow: 2px 2px 2px grey;
+}
+
+.warnings h2{
+  color: #05193e;
+}
+
+.explanation{
+  margin-top:10px;
+  padding: 15px;
+  border-radius: 15px;
+  background-color: #c6d5f1;
+  border:2px solid #86adf6;
+
+}
+
+.explanation h2{
+  color: #05193e;
+
+}
+
+
+.recommend{
+  margin-top:10px;
+  padding: 10px;
+  padding-left: 15px;
+  border-radius: 15px;
+  background-color: #d2f7da;
+  color: rgb(3, 94, 3);
+  border:2px solid #6af092;
+
+}
+
+.again{
+  text-align: center;
+  margin: 15px;
+  
+}
+
+.again button{
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background-color: #05193e;
+  color: #fff;
+}
+
+.again button:hover{
+  background-color: #0b398e;
+  cursor: pointer;
+}
+
+.hero{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.image img{
+  width: 200px;
+  height: 200px;
+}
+
+
+
+.icons i{
+  font-size: 26px;
+  color: #05193e;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
