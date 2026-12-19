@@ -309,6 +309,206 @@
 
 
 
+/* Tablet responsive design */
+@media screen and (max-width: 1024px) {
+
+  .container,
+  .result {
+    width: 90%;
+  }
+
+  .inner {
+    width: 90%;
+  }
+
+  .cardOuter {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    flex: 1 1 250px;
+  }
+
+  .text {
+    width: 95%;
+  }
+
+  .hero {
+    gap: 20px;
+  }
+}
+
+
+/* Mobile responsive design */
+@media screen and (max-width: 768px) {
+
+  /* Navbar */
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .pages {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Hero section */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 15px;
+  }
+
+  .hero div h1 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  .hero div h3 {
+    font-size: 16px;
+  }
+
+  .image img {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* Message input */
+  .container {
+    width: 90%;
+    height: auto;
+    padding: 15px;
+    margin-top: 25px;
+  }
+
+  .text {
+    width: 95%;
+    height: 140px;
+  }
+
+  .btn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .btn .analyse {
+    margin-right: 0;
+  }
+
+  /* Details section */
+  .inner {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .cardOuter {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    width: auto;
+  }
+
+  .info {
+    font-size: 13px;
+  }
+
+  /* Analysis result */
+  .analysis {
+    margin: 20px 10px;
+  }
+
+  .result {
+    width: 100%;
+  }
+
+  .header {
+    padding: 10px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .discover {
+    padding: 12px;
+  }
+
+  /* Footer */
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .footer p {
+    font-size: 13px;
+  }
+}
+
+
+/* Small mobile screens */
+@media screen and (max-width: 480px) {
+
+  .hero div h1 {
+    font-size: 23px;
+    line-height: 32px;
+  }
+
+  .hero div h3 {
+    font-size: 14px;
+  }
+
+  .hero div p {
+    font-size: 13px;
+  }
+
+  .image img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .container {
+    width: 85%;
+  }
+
+  .text {
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .btn {
+    justify-content: center;
+  }
+
+  .btn button {
+    font-size: 12px;
+  }
+
+  .card h3 {
+    font-size: 17px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  .result h2 {
+    font-size: 18px;
+  }
+
+  .footer h4 {
+    font-size: 15px;
+  }
+}
+
+
+
+
 
 
 
