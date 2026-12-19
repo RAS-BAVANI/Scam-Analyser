@@ -52,7 +52,7 @@ function Message(){
             setResult(data)
         }
         catch(error){
-            setError(error)
+            setError(error.message)
         }
 
         finally{
